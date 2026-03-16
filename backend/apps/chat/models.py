@@ -1,0 +1,1 @@
+# Chat app - No models needed for basic implementation

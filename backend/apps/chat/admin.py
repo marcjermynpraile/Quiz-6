@@ -1,0 +1,1 @@
+# Chat app - No admin registration needed for basic implementation
